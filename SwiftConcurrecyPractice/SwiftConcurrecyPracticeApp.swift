@@ -11,7 +11,7 @@ import SwiftUI
 struct SwiftConcurrecyPracticeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TaskPracticeHomeView()
         }
     }
 }
